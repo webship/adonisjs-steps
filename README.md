@@ -91,6 +91,7 @@ bash core/scripts/plugins.sh --require adonisjs --with-needs
 bash core/scripts/plugins.sh --activate adonisjs --with-needs
 bash core/scripts/plugins.sh --install adonisjs
 bash dev/cmd-adonisjs-project.sh adonissite --install --add-users
+bash dev/cmd-tools-testing.sh adonissite          # once: webship-js, this pack, the tags, the users registry, a first feature
 bash dev/cmd-tools-testing.sh adonissite --run
 ```
 
