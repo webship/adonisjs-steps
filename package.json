@@ -1,0 +1,74 @@
+{
+  "name": "@webship-js/adonisjs-steps",
+  "version": "2.0.0",
+  "description": "Cucumber step definitions for apps built with AdonisJS, a pack for webship-js (Playwright and Cucumber): pages rendered on the server and pages drawn in the browser from the server's page object, each waited on until it is ready (drawn, its components started, no visit in flight), forms and the errors of the server's checks beside each field, the fields kept after a refusal, one-time messages, a form sent with an expired security token, the login, the logout and the pages that need a login or are only for visitors, the session cookie, the 404 and 500 pages, and the debug page of the development server, absent in production. Proven on the official starter kits (server-rendered, React and Vue), never waiting on a clock.",
+  "main": "tests/step-definitions/adonisjs-helpers.js",
+  "files": [
+    "tests/step-definitions/",
+    "tests/features/",
+    "README.md",
+    "LICENSE",
+    "assets/logo.svg",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "cucumber-js --config cucumber.js",
+    "test:dry": "cucumber-js --config cucumber.js --dry-run",
+    "test:examples": "node tests/check-examples.js",
+    "test:paths": "node tests/check-paths.js",
+    "test:must-fail": "node tests/check-must-fail.js",
+    "test:chromium": "BROWSER=chromium cucumber-js --config cucumber.js",
+    "test:firefox": "BROWSER=firefox cucumber-js --config cucumber.js",
+    "test:webkit": "BROWSER=webkit cucumber-js --config cucumber.js",
+    "test:headed": "HEADLESS=false cucumber-js --config cucumber.js",
+    "generate-reports": "generate-reports",
+    "test:fast": "SLOW_MO=0 cucumber-js --config cucumber.js"
+  },
+  "keywords": [
+    "webship-js",
+    "adonisjs",
+    "inertia",
+    "edge",
+    "vinejs",
+    "starter-kit",
+    "csrf",
+    "sessions",
+    "cucumber",
+    "cucumber-js",
+    "playwright",
+    "bdd",
+    "gherkin",
+    "step-definitions",
+    "e2e-testing"
+  ],
+  "author": "Webship.co",
+  "funding": {
+    "type": "individual",
+    "url": "https://webship.co/sponsor"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/webship/adonisjs-steps.git"
+  },
+  "bugs": {
+    "url": "https://github.com/webship/adonisjs-steps/issues"
+  },
+  "homepage": "https://github.com/webship/adonisjs-steps#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">= 24.0"
+  },
+  "peerDependencies": {
+    "webship-js": "^2.0.21"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.0",
+    "webship-js": "^2.0.21"
+  },
+  "overrides": {
+    "@cucumber/cucumber": "^12"
+  }
+}
