@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/adonisjs-steps",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Cucumber step definitions for apps built with AdonisJS, a pack for webship-js (Playwright and Cucumber): pages rendered on the server and pages drawn in the browser from the server's page object, each waited on until it is ready (drawn, its components started, no visit in flight), forms and the errors of the server's checks beside each field, the fields kept after a refusal, one-time messages, a form sent with an expired security token, the login, the logout and the pages that need a login or are only for visitors, the session cookie, the 404 and 500 pages, and the debug page of the development server, absent in production. Proven on the official starter kits (server-rendered, React and Vue), never waiting on a clock.",
   "main": "tests/step-definitions/adonisjs-helpers.js",
   "files": [
